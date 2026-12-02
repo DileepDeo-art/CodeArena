@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "topic": "Arrays",
+    "description": "Find two numbers in the array that add up to the target."
+  },
+  {
+    "id": 2,
+    "title": "Reverse String",
+    "difficulty": "Easy",
+    "topic": "Strings",
+    "description": "Reverse the given string."
+  },
+  {
+    "id": 3,
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "topic": "Searching",
+    "description": "Find the target in a sorted array."
+  },
+  {
+    "id": 4,
+    "title": "Palindrome Number",
+    "difficulty": "Easy",
+    "topic": "Math",
+    "description": "Check whether an integer reads the same backward."
+  }
+]
